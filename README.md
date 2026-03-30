@@ -1,16 +1,40 @@
-## Hi there 👋
+Hey there! 👋
 
-<!--
-**hamtech221/hamtech221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm M. Hamza, an aspiring electrical engineer.
 
-Here are some ideas to get you started:
+I design and build real-world engineering systems, especially in digital design, automation, and embedded hardware.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If an idea makes sense logically, I enjoy turning it into a working system.
+
+My main focus areas include FPGA development, PLC programming, and embedded systems. I’ve also worked with AVR microcontrollers, UART communication, and Arduino-based systems, and I’m currently exploring PCB design.
+
+I’ve built several projects including an FPGA-based system, PLC-based control systems (traffic light, water tank controller, parking system), and a home automation system controlled via an Android app.
+
+---
+
+### 🚀 Projects
+- FPGA-based Voice Controlled Robot with Adaptive Noise Cancellation 
+- PLC Control Systems (Traffic Light, Water Tank, Parking System)  
+- AVR-based Home Automation System (Android + UART)  
+- PCB Design Project (in progress)
+
+---
+
+### 🛠️ Tools & Technologies
+- FPGA (Vivado)  
+- PLC Programming (Ladder Logic)  
+- Embedded C (AVR)  
+- Arduino  
+- UART Communication  
+- PCB Design (learning)
+
+---
+
+### ⚡ Fun Facts
+- I enjoy solving logic-based engineering problems  
+- Interested in embedded systems and automation  
+- Always learning by building projects  
+
+---
+
+If you want to connect or collaborate, feel free to reach out!
